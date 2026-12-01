@@ -1,0 +1,95 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  background-color: #6a704fb9;
+  color: #000000;
+
+  margin: 50px 125px;
+
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  max-width: 1700px;
+}
+
+image{max-width: 100px;}
+
+h1,
+h2,
+h3 {
+  color: #0a0a0ad5;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  background-color: #62806faf;
+}
+
+
+h1 {
+  font-size: 90px;
+  background-color: #615b5c;
+}
+
+h2 {
+  font-size: 45px;
+}
+
+h3 {
+  font-size: 45px;
+}
+
+
+a {
+  color: #515c8f;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #b6adab;
+  text-decoration: none;
+
+}
+
+#creation {
+  background-color: #5d7599;
+}
+
+#Team {
+  background-color: brown;
+}
+
+#teams {
+  background-color: peru;
+}
+
+#Best {
+  background-color: palegoldenrod;
+}
+
+#Original {
+  background-color: tomato;
+}
+
+nav{
+  background-color: brown;
+  color: #515c8f;
+  padding: 1rem;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+nav div{
+  display: flex;
+  gap: 2rem;
+}
+
+main{
+  max-width: 1350px;
+  margin: 0 auto;
+}
